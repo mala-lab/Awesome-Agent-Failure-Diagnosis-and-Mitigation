@@ -183,5 +183,6 @@ The categories below are editorial groupings based on each paper's stated task a
 | AFTraj-2K | Safe/unsafe trajectories for online auditing | [Dataset](https://huggingface.co/datasets/ZBox008003/AFTraj) |
 | AgentErrorBench | General-agent errors and debugging | [Project repository](https://github.com/ulab-uiuc/AgentDebug) |
 | ATBench | Agent safety evaluation and diagnosis | [Dataset](https://huggingface.co/datasets/AI45Research/ATBench) |
+| Silent failures in AI tooling | Ten source-linked cases for diagnosing failures in agent tools, memory and evaluation | [Dataset](https://huggingface.co/datasets/hermes-labs-ai/silent-failures-ai-tooling) |
 
 
