@@ -100,6 +100,7 @@ This list also includes related agent debugging, diagnostic guardrails, and expe
 ### Intervention-Based Debugging
 
 - **[Ma2025] DoVer.** DoVer: Intervention-Driven Auto Debugging for LLM Multi-Agent Systems. *arXiv*, 2025. [\[paper\]](https://arxiv.org/abs/2512.06749)
+- **[Du2026] AUDITA / CulpaBench.** AUDITA: certified auditing and causal attribution of adverse outcomes in autonomous multi-agent systems. *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2608.22160)
 
 ### Related General-Agent Diagnosis
 
@@ -160,6 +161,7 @@ The categories below are editorial groupings based on each paper's stated task a
 | VerifyMAS | MAS attribution | Full trajectory and error hypotheses | Validated errors and responsible agents |
 | DeFA | Agent/MAS attribution | Step content and dependency graphs | Agent, decisive step, error category |
 | DoVer | MAS debugging | Logs, interventions, re-execution | Tested task repairs |
+| AUDITA | MAS attribution (graded, certified) | Signed inter-agent message log, counterfactual replay, declared duty standard | Per-agent graded responsibility and culpability verdict |
 | AgentDebug | General-agent diagnosis | Module-level trajectory analysis | Critical errors and corrective feedback |
 | DoCtOR | MAS reflection | Attribution and counterfactual correction | Responsible-agent reflection |
 | TraceFix | MAS protocol repair | Formal counterexamples and runtime operations | Repaired protocol; coordination enforcement |
